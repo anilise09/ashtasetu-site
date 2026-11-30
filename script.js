@@ -55,6 +55,26 @@ navLinks.addEventListener('click', (event) => {
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
 
+// The dark / light switch. The page is light until the visitor picks dark; the choice is one word kept in this
+// browser only, and each page's head applies it before the page paints (no flash of the other colours).
+const modeButton = document.querySelector('[data-mode]');
+if (modeButton) {
+  const root = document.documentElement;
+  const themeColor = document.querySelector('meta[name=theme-color]');
+  const sync = () => {
+    const dark = root.getAttribute('data-theme') === 'dark';
+    modeButton.setAttribute('aria-checked', String(dark));
+    if (themeColor) themeColor.setAttribute('content', dark ? '#150a1b' : '#fff9f7');
+  };
+  sync();
+  modeButton.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    try { localStorage.setItem('ashtasetu-theme', dark ? 'dark' : 'light'); } catch (e) { /* private mode: it lasts this visit */ }
+    sync();
+  });
+}
+
 // The mascots: AshtaSetu's dancing couple, cut out, in the header, the footer and at the top of the home page's
 // hero. They dance in one place. The dance is a transparent WebM, used only where transparent WebM plays properly
 // (not Safari or anything on iOS) and never for reduced motion; everywhere else the cut-out still stands. Nothing
