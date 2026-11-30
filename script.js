@@ -91,7 +91,7 @@ function danceVideo(box) {
     video = document.createElement('video');
     Object.assign(video, { muted: true, loop: true, playsInline: true, preload: 'auto' });
     video.setAttribute('aria-hidden', 'true');
-    video.src = 'assets/mascot/couple-waltz.webm';
+    video.src = '/assets/mascot/couple-waltz.webm';
     video.addEventListener('playing', () => box.classList.add('dancing'), { once: true });
     box.appendChild(video);
   }

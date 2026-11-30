@@ -100,3 +100,4 @@ body{overflow-x:clip}.marquee{margin-inline:0}.hero-art{overflow:clip}
 :root[data-theme=dark] :focus-visible{outline-color:#ff8fb8}
 @media(max-width:720px){:root[data-theme=dark] .nav-links{background:#1d0e24;box-shadow:0 20px 30px #0008}}
 :root[data-theme=dark] .footer-brand{justify-self:start;align-self:center}
+.lost{min-height:60vh}.lost-actions{margin:30px 0 0}.doc a.button-primary{color:#fff;text-decoration:none}
