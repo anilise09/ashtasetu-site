@@ -101,3 +101,11 @@ body{overflow-x:clip}.marquee{margin-inline:0}.hero-art{overflow:clip}
 @media(max-width:720px){:root[data-theme=dark] .nav-links{background:#1d0e24;box-shadow:0 20px 30px #0008}}
 :root[data-theme=dark] .footer-brand{justify-self:start;align-self:center}
 .lost{min-height:60vh}.lost-actions{margin:30px 0 0}.doc a.button-primary{color:#fff;text-decoration:none}
+
+/* Light theme: small text and pink labels were 2.9-3.7:1 on the cream page; these darker values reach 4.5:1 or more (dark has its own) */
+:root:not([data-theme=dark]) .hero-note,:root:not([data-theme=dark]) .fresh-note,:root:not([data-theme=dark]) .footer p,:root:not([data-theme=dark]) .preview-tab{color:#6e6270}
+:root:not([data-theme=dark]) .eyebrow,:root:not([data-theme=dark]) .kicker,:root:not([data-theme=dark]) .preview-tab[aria-selected=true],:root:not([data-theme=dark]) .faq details a,:root:not([data-theme=dark]) .doc a{color:#c41f69}
+:root:not([data-theme=dark]) .safety-section .eyebrow,:root:not([data-theme=dark]) .safety-section .kicker,:root:not([data-theme=dark]) .closing .eyebrow,:root:not([data-theme=dark]) .closing .kicker,:root:not([data-theme=dark]) .doc a.button-primary{color:var(--pink)}
+:root:not([data-theme=dark]) .doc a.button-primary{color:#fff}
+:root:not([data-theme=dark]) .prompt-art span{color:#c41f69}
+:root:not([data-theme=dark]) .safety-section .kicker,:root:not([data-theme=dark]) .safety-section .eyebrow{color:#ff8fba}
