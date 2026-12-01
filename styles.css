@@ -109,3 +109,4 @@ body{overflow-x:clip}.marquee{margin-inline:0}.hero-art{overflow:clip}
 :root:not([data-theme=dark]) .doc a.button-primary{color:#fff}
 :root:not([data-theme=dark]) .prompt-art span{color:#c41f69}
 :root:not([data-theme=dark]) .safety-section .kicker,:root:not([data-theme=dark]) .safety-section .eyebrow{color:#ff8fba}
+:root:not([data-theme=dark]) .nav-links a[aria-current=page],:root:not([data-theme=dark]) [role=columnheader]{color:#c41f69}
