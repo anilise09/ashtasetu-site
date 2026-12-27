@@ -1,8 +1,8 @@
 const screens = {
-  discover: { file: 'discover.webp', alt: 'Discover screen with a synthetic prototype profile', caption: 'Discover • find people who fit your pace' },
-  explore: { file: 'explore.webp', alt: 'Explore screen from the AshtaSetu prototype', caption: 'Explore • follow what sparks your interest' },
+  discover: { file: 'discover.webp', alt: 'Discover screen with a synthetic example profile', caption: 'Discover • find people who fit your pace' },
+  explore: { file: 'explore.webp', alt: 'Explore preview: browse shared interests', caption: 'Explore • follow what sparks your interest' },
   openers: { file: 'openers.webp', alt: 'A new chat suggesting first lines from what you share with a synthetic test profile', caption: 'Connect • start with something you share' },
-  chat: { file: 'chat.webp', alt: 'Chat screen from the AshtaSetu prototype', caption: 'Chat • keep the conversation going' },
+  chat: { file: 'chat.webp', alt: 'Chat preview: start a conversation', caption: 'Chat • keep the conversation going' },
 };
 
 const tabs = [...document.querySelectorAll('.preview-tab')];
