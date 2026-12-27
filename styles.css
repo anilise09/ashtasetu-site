@@ -105,3 +105,12 @@ undefined
 :root:not([data-theme=dark]) .prompt-art span{color:#c41f69}
 :root:not([data-theme=dark]) .safety-section .kicker,:root:not([data-theme=dark]) .safety-section .eyebrow{color:#ff8fba}
 :root:not([data-theme=dark]) .nav-links a[aria-current=page],:root:not([data-theme=dark]) [role=columnheader]{color:#c41f69}
+
+/* Unified rotating globe theme control shared by the Ashtadeep family. */
+.theme-mode{position:relative;flex:none;width:60px;height:42px;padding:0;border:0;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--line) 55%,transparent);display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.theme-mode:hover{background:color-mix(in srgb,var(--peach) 72%,var(--cream))}
+.theme-dome{position:absolute;left:14px;top:13px;width:32px;height:16px;border-radius:32px 32px 0 0;overflow:hidden}
+.theme-dome::before{content:"";position:absolute;inset:0 0 -100%;background:radial-gradient(farthest-side,#ffd028 80%,transparent) left 70% top 20% / 7px 7px no-repeat,radial-gradient(farthest-side,#1b2448 92%,transparent) left 62% bottom 21% / 5.5px 5.5px no-repeat,radial-gradient(farthest-side,#eef0f1 92%,transparent) left 70% bottom 20% / 7px 7px no-repeat,linear-gradient(#a6dbfb 50%,#1b2448 0);transform:rotate(var(--theme-turn,0turn));transition:transform .8s cubic-bezier(.5,-.25,.3,1.25)}
+.theme-mode::after{content:"";position:absolute;left:8px;right:8px;top:28px;height:1.5px;border-radius:2px;background:var(--ink);opacity:.55}
+@media(max-width:720px){.theme-mode{width:50px;height:38px}.theme-dome{left:9px;top:11px}.theme-mode::after{left:6px;right:6px;top:26px}}
+@media(prefers-reduced-motion:reduce){.theme-dome::before{transition:none}}

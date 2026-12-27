@@ -114,3 +114,25 @@ if (hosts) {
     }, 280);
   }, 5200);
 }
+
+// Unified queued day/night globe rotation.
+const modeButton = document.querySelector('[data-mode]');
+if (modeButton) {
+  const root = document.documentElement;
+  const themeColor = document.querySelector('meta[name=theme-color]');
+  let turn = root.getAttribute('data-theme') === 'dark' ? 0.5 : 0;
+  const sync = () => {
+    const dark = root.getAttribute('data-theme') === 'dark';
+    modeButton.setAttribute('aria-checked', String(dark));
+    modeButton.style.setProperty('--theme-turn', turn + 'turn');
+    if (themeColor) themeColor.setAttribute('content', dark ? '#150a1b' : '#fff9f7');
+  };
+  sync();
+  modeButton.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    turn += 0.5;
+    try { localStorage.setItem('ashtasetu-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync();
+  });
+}
