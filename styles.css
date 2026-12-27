@@ -46,12 +46,7 @@ body{overflow-x:clip}.marquee{margin-inline:0}.hero-art{overflow:clip}
 @media(max-width:1180px) and (min-width:721px){.nav-company{display:none}}
 
 /* The dark / light switch: a sun on the horizon by day, a moon under the dome at night. */
-.theme-mode{flex:none;width:60px;height:42px;padding:0;border-radius:999px;border:1.5px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;transition:background-color .2s}
-.theme-mode:hover{background:var(--peach)}
-.theme-dome{position:relative;box-sizing:content-box;width:26px;height:13px;border-radius:26px 26px 0 0;background:#ffb25b;border-bottom:2px solid var(--ink);transition:background-color .3s}
-.theme-dome::before{content:"";position:absolute;left:6px;top:3px;width:8px;height:8px;border-radius:50%;box-shadow:inset -3px -1px 0 0 #fff;opacity:0;transition:opacity .3s}
-@media(max-width:720px){.theme-mode{width:50px;height:38px}}
-
+undefined
 /* Dark: the same coral and pink on deep plum. The coloured bands (marquee, safety, closing) were already dark. */
 :root[data-theme=dark]{color-scheme:dark;--ink:#f7edf4;--muted:#bdaac2;--cream:#150a1b;--line:#3b2646;--peach:#2d1636;--shadow:0 24px 80px rgba(0,0,0,.5);--pink:#ff6fa7}
 :root[data-theme=dark] .theme-mode{background:#231029}
